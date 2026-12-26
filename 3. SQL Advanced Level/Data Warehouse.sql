@@ -1,0 +1,11 @@
+-- DATA WAREHOUSE
+-- A subject-oriented, integrated, time-variant and non-volatile collection of data in support of management's decision-making process
+-- ie DWHs focus on a business area (such as finance,sales, customers etc) <subject-oriented> ; integrates multiple source systems <integrated>; 
+-- you can keep historical data inside the DWH <time-variant>; 
+-- once the data enters the dwh, it is not deleted or modified <non-volatile> 
+
+-- For a DWH, the data team will not manually collect data , you will have the ETL (Extract, Transform and Load) component 
+-- You can create integrated reports from multiple sources (brings the sources together in one place)
+-- Can also access historical data
+-- The process is automated
+-- DWH is more organized and good for data management
